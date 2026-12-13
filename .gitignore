@@ -1,0 +1,17 @@
+node_modules/
+*.sqlite*
+*.db*
+*.later
+.env*
+*.key
+data/
+*.log
+__pycache__/
+*.pyc
+.venv/
+.later-us/
+*.pem
+*.zip
+later-us-mcp.json
+.DS_Store
+Thumbs.db

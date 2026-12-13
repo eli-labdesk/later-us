@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node launcher.cjs",
+    "test": "node test.mjs && node setup-test.mjs && node qa/backup-test.mjs",
+    "check": "tsc"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "esbuild": "0.28.0",
+    "zod": "3.25.76"
+  },
+  "name": "later-us",
+  "version": "1.0.0-rc.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/node": "22.19.19",
+    "typescript": "5.9.3"
+  },
+  "license": "(MIT AND CC-BY-4.0)"
+}
